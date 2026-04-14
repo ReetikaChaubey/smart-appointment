@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Booking - Professional Appointment System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">SmartBook India</div>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active">Home</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#services" class="nav__link">Services</a></li>
+                    <li class="nav__item"><a href="#booking" class="nav__link">Book Now</a></li>
+                    <li class="nav__item"><a href="#testimonials" class="nav__link">Testimonials</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    ✕
+                </div>
+            </div>
+            <div class="nav__btns">
+                <div class="nav__toggle" id="nav-toggle">
+                    ☰
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Home Section -->
+        <section class="home section" id="home">
+            <div class="home__container container grid">
+                <div class="home__data">
+                    <h1 class="home__title">Book Your <span>Perfect</span> Appointment</h1>
+                    <p class="home__description">Experience seamless booking with our smart system. Choose your service, pick a date and time, and get confirmed instantly - perfect for busy Indian lifestyles.</p>
+                    <a href="#booking" class="button button--flex">
+                        Book Now ➡️
+                    </a>
+                </div>
+                <div class="home__img">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500" alt="Booking illustration">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="about__container container grid">
+                <div class="about__data">
+                    <h2 class="section__title">Why Choose SmartBook?</h2>
+                    <p class="about__description">We provide a modern, efficient way to book appointments for various services across India. Our platform ensures you get the best experience with real-time availability and instant confirmations.</p>
+                    <div class="about__features">
+                        <div class="feature">
+                            🕐
+                            <h3>Real-time Availability</h3>
+                            <p>Check available slots instantly</p>
+                        </div>
+                        <div class="feature">
+                            🛡️
+                            <h3>Secure Booking</h3>
+                            <p>Your data is protected</p>
+                        </div>
+                        <div class="feature">
+                            📱
+                            <h3>Mobile Friendly</h3>
+                            <p>Book from any device</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about__img">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500" alt="About illustration">
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section" id="services">
+            <h2 class="section__title">Our Services</h2>
+            <div class="services__container container grid">
+                <a href="car-repair.html" class="services__card">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400" alt="Car Repair" class="services__img">
+                    <h3 class="services__title">Car Repair</h3>
+                    <p class="services__description">Professional automotive repair services with certified mechanics.</p>
+                </a>
+                <a href="beauty-salon.html" class="services__card">
+                    <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400" alt="Beauty Salon" class="services__img">
+                    <h3 class="services__title">Beauty Salon</h3>
+                    <p class="services__description">Complete beauty treatments and styling services.</p>
+                </a>
+                <a href="doctor.html" class="services__card">
+                    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400" alt="Doctor Consultation" class="services__img">
+                    <h3 class="services__title">Doctor Consultation</h3>
+                    <p class="services__description">Medical consultations with experienced healthcare professionals.</p>
+                </a>
+                <a href="cleaning.html" class="services__card">
+                    <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=400" alt="Home Cleaning" class="services__img">
+                    <h3 class="services__title">Home Cleaning</h3>
+                    <p class="services__description">Professional cleaning services for your home or office.</p>
+                </a>
+                <a href="fitness.html" class="services__card">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400" alt="Fitness Training" class="services__img">
+                    <h3 class="services__title">Fitness Training</h3>
+                    <p class="services__description">Personal training sessions with certified fitness instructors.</p>
+                </a>
+                <a href="legal.html" class="services__card">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" alt="Legal Consultation" class="services__img">
+                    <h3 class="services__title">Legal Consultation</h3>
+                    <p class="services__description">Professional legal advice and consultation services.</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section class="booking section" id="booking">
+            <h2 class="section__title">Book Your Appointment</h2>
+            <div class="booking__container container">
+                <form class="booking__form" id="bookingForm">
+                    <div class="form__group">
+                        <label for="service">Service</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select a service</option>
+                            <option value="car-repair">Car Repair</option>
+                            <option value="beauty-salon">Beauty Salon</option>
+                            <option value="doctor">Doctor Consultation</option>
+                            <option value="cleaning">Home Cleaning</option>
+                            <option value="fitness">Fitness Training</option>
+                            <option value="legal">Legal Consultation</option>
+                        </select>
+                    </div>
+                    <div class="form__group">
+                        <label for="date">Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form__group">
+                        <label>Available Time Slots</label>
+                        <div class="time-slots" id="timeSlots"></div>
+                    </div>
+                    <div class="form__group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <button type="submit" class="button button--flex">
+                        Book Appointment ✅
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials section" id="testimonials">
+            <h2 class="section__title">What Our Clients Say</h2>
+            <div class="testimonials__container container">
+                <div class="testimonials__swiper">
+                    <div class="testimonial">
+                        <div class="testimonial__data">
+                            <div class="testimonial__header">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100" alt="Client" class="testimonial__img">
+                                <div>
+                                    <h3 class="testimonial__name">Priya Sharma</h3>
+                                    <span class="testimonial__client">Car Repair Client</span>
+                                </div>
+                            </div>
+                            <div class="testimonial__stars">
+                                ★
+                                ★
+                                ★
+                                ★
+                                ★
+                            </div>
+                        </div>
+                        <p class="testimonial__description">"Excellent service! The booking was seamless and the mechanic was very professional. Highly recommend SmartBook India for all your car needs."</p>
+                    </div>
+                    <div class="testimonial">
+                        <div class="testimonial__data">
+                            <div class="testimonial__header">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100" alt="Client" class="testimonial__img">
+                                <div>
+                                    <h3 class="testimonial__name">Rajesh Kumar</h3>
+                                    <span class="testimonial__client">Beauty Salon Client</span>
+                                </div>
+                            </div>
+                            <div class="testimonial__stars">
+                                ★
+                                ★
+                                ★
+                                ★
+                                ★
+                            </div>
+                        </div>
+                        <p class="testimonial__description">"Love the ease of booking appointments. The interface is so intuitive and the confirmation comes instantly. What a great experience with SmartBook India!"</p>
+                    </div>
+                    <div class="testimonial">
+                        <div class="testimonial__data">
+                            <div class="testimonial__header">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100" alt="Client" class="testimonial__img">
+                                <div>
+                                    <h3 class="testimonial__name">Anjali Patel</h3>
+                                    <span class="testimonial__client">Doctor Consultation</span>
+                                </div>
+                            </div>
+                            <div class="testimonial__stars">
+                                ★
+                                ★
+                                ★
+                                ★
+                                ★
+                            </div>
+                        </div>
+                        <p class="testimonial__description">"SmartBook India made scheduling my doctor's appointment so easy. No more long waiting times on phone. The system is absolutely fantastic!"</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <h2 class="section__title">Contact Us</h2>
+            <div class="contact__container container grid">
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <div class="contact__card">
+                            ✉️
+                            <h3 class="contact__card-title">Email</h3>
+                            <span class="contact__card-data">info@smartbook.in</span>
+                        </div>
+                        <div class="contact__card">
+                            📞
+                            <h3 class="contact__card-title">Phone</h3>
+                            <span class="contact__card-data">+91 98765 43210</span>
+                        </div>
+                        <div class="contact__card">
+                            📍
+                            <h3 class="contact__card-title">Location</h3>
+                            <span class="contact__card-data">Mumbai, Maharashtra</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact__content">
+                    <form class="contact__form" id="contactForm">
+                        <div class="contact__form-group">
+                            <label for="contactName">Name</label>
+                            <input type="text" id="contactName" name="name" required>
+                        </div>
+                        <div class="contact__form-group">
+                            <label for="contactEmail">Email</label>
+                            <input type="email" id="contactEmail" name="email" required>
+                        </div>
+                        <div class="contact__form-group">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="button button--flex">
+                            Send Message ✈️
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer section">
+        <div class="footer__container container grid">
+            <div class="footer__content">
+                <a href="#" class="footer__logo">SmartBook India</a>
+                <p class="footer__description">Your smart solution for booking appointments effortlessly across India.</p>
+            </div>
+            <div class="footer__content">
+                <h3 class="footer__title">Quick Links</h3>
+                <ul class="footer__links">
+                    <li><a href="#home" class="footer__link">Home</a></li>
+                    <li><a href="#about" class="footer__link">About</a></li>
+                    <li><a href="#services" class="footer__link">Services</a></li>
+                    <li><a href="#booking" class="footer__link">Book Now</a></li>
+                </ul>
+            </div>
+            <div class="footer__content">
+                <h3 class="footer__title">Follow Us</h3>
+                <div class="footer__social">
+                    <a href="#" class="footer__social-link">f</a>
+                    <a href="#" class="footer__social-link">t</a>
+                    <a href="#" class="footer__social-link">i</a>
+                    <a href="#" class="footer__social-link">in</a>
+                </div>
+            </div>
+        </div>
+        <span class="footer__copy">&#169; 2024 SmartBook India. All rights reserved.</span>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal__content">
+            <div class="modal__header">
+                <h3>Booking Confirmed!</h3>
+                <button class="modal__close" id="modalClose">
+                    ✕
+                </button>
+            </div>
+            <div class="modal__body" id="modalBody">
+                <!-- Booking details will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Up -->
+    <a href="#" class="scrollup" id="scroll-up">
+        ↑
+    </a>
+
+    <!-- Loading -->
+    <div class="loading" id="loading">
+        <div class="loading__spinner"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

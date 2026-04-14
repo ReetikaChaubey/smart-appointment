@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Consultation - SmartBook India</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">SmartBook India</div>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="index.html#about" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="index.html#services" class="nav__link">Services</a></li>
+                    <li class="nav__item"><a href="#booking" class="nav__link">Book Now</a></li>
+                    <li class="nav__item"><a href="index.html#testimonials" class="nav__link">Testimonials</a></li>
+                    <li class="nav__item"><a href="index.html#contact" class="nav__link">Contact</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    ✕
+                </div>
+            </div>
+            <div class="nav__btns">
+                <div class="nav__toggle" id="nav-toggle">
+                    ☰
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Service Detail Section -->
+        <section class="service-detail section">
+            <div class="service-detail__container container grid">
+                <div class="service-detail__data">
+                    <h1 class="service-detail__title">Legal Consultation</h1>
+                    <p class="service-detail__description">Professional legal advice and consultation services. Get expert guidance from qualified lawyers in various areas of law including civil, criminal, corporate, and family law matters.</p>
+                    <div class="service-detail__features">
+                        <div class="feature-item">
+                            <h4>Civil Law</h4>
+                            <p>Property disputes, contracts, and civil litigation</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Corporate Law</h4>
+                            <p>Business formation, contracts, and compliance</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Family Law</h4>
+                            <p>Divorce, custody, and family dispute resolution</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Criminal Law</h4>
+                            <p>Criminal defense and legal representation</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Tax Law</h4>
+                            <p>Tax planning and compliance advice</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Immigration Law</h4>
+                            <p>Visa, citizenship, and immigration matters</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-detail__img">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600" alt="Legal Consultation">
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section class="booking section" id="booking">
+            <h2 class="section__title">Book Legal Consultation</h2>
+            <div class="booking__container container">
+                <form class="booking__form" id="bookingForm">
+                    <div class="form__group">
+                        <label for="service">Legal Area</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select legal area</option>
+                            <option value="civil">Civil Law</option>
+                            <option value="corporate">Corporate Law</option>
+                            <option value="family">Family Law</option>
+                            <option value="criminal">Criminal Law</option>
+                            <option value="tax">Tax Law</option>
+                            <option value="immigration">Immigration Law</option>
+                        </select>
+                    </div>
+                    <div class="form__group">
+                        <label for="consultationType">Consultation Type</label>
+                        <select id="consultationType" name="consultationType" required>
+                            <option value="">Select type</option>
+                            <option value="initial">Initial Consultation (30 min)</option>
+                            <option value="detailed">Detailed Consultation (60 min)</option>
+                            <option value="case-review">Case Review</option>
+                            <option value="document-review">Document Review</option>
+                        </select>
+                    </div>
+                    <div class="form__group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form__group">
+                        <label>Available Time Slots</label>
+                        <div class="time-slots" id="timeSlots"></div>
+                    </div>
+                    <div class="form__group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="caseSummary">Brief Case Summary</label>
+                        <textarea id="caseSummary" name="caseSummary" rows="4" placeholder="Please provide a brief summary of your legal matter" required></textarea>
+                    </div>
+                    <div class="form__group">
+                        <label for="urgency">Urgency Level</label>
+                        <select id="urgency" name="urgency" required>
+                            <option value="">Select urgency</option>
+                            <option value="normal">Normal (within 1 week)</option>
+                            <option value="urgent">Urgent (within 3 days)</option>
+                            <option value="emergency">Emergency (same day)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="button button--flex">
+                        Book Legal Consultation ✅
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer section">
+        <div class="footer__container container grid">
+            <div class="footer__content">
+                <a href="index.html" class="footer__logo">SmartBook India</a>
+                <p class="footer__description">Your smart solution for booking appointments effortlessly across India.</p>
+            </div>
+            <div class="footer__content">
+                <h3 class="footer__title">Quick Links</h3>
+                <ul class="footer__links">
+                    <li><a href="index.html" class="footer__link">Home</a></li>
+                    <li><a href="index.html#about" class="footer__link">About</a></li>
+                    <li><a href="index.html#services" class="footer__link">Services</a></li>
+                    <li><a href="#booking" class="footer__link">Book Now</a></li>
+                </ul>
+            </div>
+            <div class="footer__content">
+                <h3 class="footer__title">Follow Us</h3>
+                <div class="footer__social">
+                    <a href="#" class="footer__social-link">f</a>
+                    <a href="#" class="footer__social-link">t</a>
+                    <a href="#" class="footer__social-link">i</a>
+                    <a href="#" class="footer__social-link">in</a>
+                </div>
+            </div>
+        </div>
+        <span class="footer__copy">&#169; 2024 SmartBook India. All rights reserved.</span>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal__content">
+            <div class="modal__header">
+                <h3>Booking Confirmed!</h3>
+                <button class="modal__close" id="modalClose">
+                    ✕
+                </button>
+            </div>
+            <div class="modal__body" id="modalBody">
+                <!-- Booking details will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Up -->
+    <a href="#" class="scrollup" id="scroll-up">
+        ↑
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

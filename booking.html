@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Book — Best Salon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">Best Salon</div>
+      <a class="back" href="index.html">← Back</a>
+    </div>
+  </header>
+
+  <main class="main container booking-page">
+    <section class="booking-panel">
+      <div class="salon-header">
+        <div class="salon-info">
+          <h2 id="serviceName">Selected Service</h2>
+          <div class="meta" id="serviceMeta"></div>
+        </div>
+      </div>
+
+      <form id="bookingForm" class="booking-form">
+        <label>Service
+          <select id="serviceSelect" required>
+            <option value="">Select service</option>
+          </select>
+        </label>
+
+        <label>Date
+          <input id="dateInput" type="date" required />
+        </label>
+
+        <div id="slots" class="slots small"></div>
+
+        <label>Name
+          <input id="nameInput" type="text" placeholder="Your full name" required />
+        </label>
+
+        <label>Mobile
+          <input id="phoneInput" type="tel" placeholder="10-digit mobile" required />
+        </label>
+
+        <button type="submit" class="btn primary">Confirm Booking</button>
+        <div id="message" class="message" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <aside class="aside">
+      <div class="card">
+        <h3>How it works</h3>
+        <ol>
+          <li>Select service & date</li>
+          <li>Pick an available slot</li>
+          <li>Enter details & confirm</li>
+        </ol>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <small>Bookings saved locally (LocalStorage).</small>
+  </footer>
+
+  <script src="booking.js"></script>
+</body>
+</html>

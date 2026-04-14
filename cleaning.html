@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Cleaning Services - SmartBook India</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">SmartBook India</div>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="index.html#about" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="index.html#services" class="nav__link">Services</a></li>
+                    <li class="nav__item"><a href="#booking" class="nav__link">Book Now</a></li>
+                    <li class="nav__item"><a href="index.html#testimonials" class="nav__link">Testimonials</a></li>
+                    <li class="nav__item"><a href="index.html#contact" class="nav__link">Contact</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    ✕
+                </div>
+            </div>
+            <div class="nav__btns">
+                <div class="nav__toggle" id="nav-toggle">
+                    ☰
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Service Detail Section -->
+        <section class="service-detail section">
+            <div class="service-detail__container container grid">
+                <div class="service-detail__data">
+                    <h1 class="service-detail__title">Home Cleaning Services</h1>
+                    <p class="service-detail__description">Professional cleaning services for your home or office. Our trained cleaning professionals use eco-friendly products and modern equipment to deliver sparkling clean spaces.</p>
+                    <div class="service-detail__features">
+                        <div class="feature-item">
+                            <h4>Deep Cleaning</h4>
+                            <p>Thorough cleaning of all surfaces and hard-to-reach areas</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Regular Cleaning</h4>
+                            <p>Weekly or monthly maintenance cleaning</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Kitchen Cleaning</h4>
+                            <p>Complete kitchen sanitization and appliance cleaning</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Bathroom Cleaning</h4>
+                            <p>Bathroom deep cleaning and disinfection</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Carpet Cleaning</h4>
+                            <p>Professional carpet and upholstery cleaning</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Window Cleaning</h4>
+                            <p>Interior and exterior window cleaning services</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-detail__img">
+                    <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600" alt="Home Cleaning Service">
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section class="booking section" id="booking">
+            <h2 class="section__title">Book Cleaning Service</h2>
+            <div class="booking__container container">
+                <form class="booking__form" id="bookingForm">
+                    <div class="form__group">
+                        <label for="service">Cleaning Type</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select cleaning type</option>
+                            <option value="deep-cleaning">Deep Cleaning</option>
+                            <option value="regular-cleaning">Regular Cleaning</option>
+                            <option value="kitchen-cleaning">Kitchen Cleaning</option>
+                            <option value="bathroom-cleaning">Bathroom Cleaning</option>
+                            <option value="carpet-cleaning">Carpet Cleaning</option>
+                            <option value="window-cleaning">Window Cleaning</option>
+                        </select>
+                    </div>
+                    <div class="form__group">
+                        <label for="frequency">Service Frequency</label>
+                        <select id="frequency" name="frequency" required>
+                            <option value="">Select frequency</option>
+                            <option value="one-time">One-time Service</option>
+                            <option value="weekly">Weekly</option>
+                            <option value="bi-weekly">Bi-weekly</option>
+                            <option value="monthly">Monthly</option>
+                        </select>
+                    </div>
+                    <div class="form__group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form__group">
+                        <label>Available Time Slots</label>
+                        <div class="time-slots" id="timeSlots"></div>
+                    </div>
+                    <div class="form__group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="address">Service Address</label>
+                        <textarea id="address" name="address" rows="3" placeholder="Complete address for service" required></textarea>
+                    </div>
+                    <div class="form__group">
+                        <label for="sqft">Approximate Area (sq ft)</label>
+                        <input type="number" id="sqft" name="sqft" min="100" placeholder="e.g., 1000" required>
+                    </div>
+                    <button type="submit" class="button button--flex">
+                        Book Cleaning Service ✅
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer section">
+        <div class="footer__container container grid">
+            <div class="footer__content">
+                <a href="index.html" class="footer__logo">SmartBook India</a>
+                <p class="footer__description">Your smart solution for booking appointments effortlessly across India.</p>
+            </div>
+            <div class="footer__content">
+                <h3 class="footer__title">Quick Links</h3>
+                <ul class="footer__links">
+                    <li><a href="index.html" class="footer__link">Home</a></li>
+                    <li><a href="index.html#about" class="footer__link">About</a></li>
+                    <li><a href="index.html#services" class="footer__link">Services</a></li>
+                    <li><a href="#booking" class="footer__link">Book Now</a></li>
+                </ul>
+            </div>
+            <div class="footer__content">
+                <h3 class="footer__title">Follow Us</h3>
+                <div class="footer__social">
+                    <a href="#" class="footer__social-link">f</a>
+                    <a href="#" class="footer__social-link">t</a>
+                    <a href="#" class="footer__social-link">i</a>
+                    <a href="#" class="footer__social-link">in</a>
+                </div>
+            </div>
+        </div>
+        <span class="footer__copy">&#169; 2024 SmartBook India. All rights reserved.</span>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal__content">
+            <div class="modal__header">
+                <h3>Booking Confirmed!</h3>
+                <button class="modal__close" id="modalClose">
+                    ✕
+                </button>
+            </div>
+            <div class="modal__body" id="modalBody">
+                <!-- Booking details will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Up -->
+    <a href="#" class="scrollup" id="scroll-up">
+        ↑
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
